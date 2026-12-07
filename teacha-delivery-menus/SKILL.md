@@ -1,7 +1,7 @@
 ---
 name: teacha-delivery-menus
 description: "Update or check Teacha menus and two-drink bundles in Wolt, Bolt Food or Foodora, including branch-specific descriptions, prices and options. GoKasa cashier work is separate."
-version: 1.0.0
+version: 1.1.0
 category: operations
 sources:
   - Reviewed user-confirmed workflows and source artifacts

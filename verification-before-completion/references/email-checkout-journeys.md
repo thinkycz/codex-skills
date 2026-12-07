@@ -12,3 +12,8 @@ Match the test to the feature contract: an email-verification link may be repeat
 - Cover repeat/late events and existing/new accounts where relevant. Inspect previously failed purchases separately; a new successful checkout does not resolve an old paid-but-unfulfilled record. Do not replay it blindly after ownership has changed.
 
 Record each exercised path and outcome, permitted cleanup and unresolved device/provider checks. A prepared scenario is not an executed result.
+
+## Store purchases and currency changes
+
+- For mobile subscriptions, verify each approved sandbox store with the configured product and account. Record purchase and restore separately, including server-side verification, entitlement ownership, expiry and reconciliation. Missing store credentials, products or test accounts block that store's end-to-end check even when API and scheduler checks pass.
+- For a currency cutover, check new purchase requests and the provider-created checkout as separate steps. Trace already-issued checkouts and paid/refundable records to their stored amounts and provider currency. Establish how open sessions will be handled through the approved cutover, and test refunds against the original charge currency.

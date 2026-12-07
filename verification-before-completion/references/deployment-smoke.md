@@ -26,3 +26,8 @@ These are separate claims. A local smoke pass does not authorize deployment; a p
 ## Equivalent environment checks
 
 Compare the effective target commands, runtime/dependency versions, flags and relevant configuration before repeating environment checks. Reuse one result for truly equivalent inputs; an environment name alone does not justify duplicate runs. Distinct configuration branches, data assumptions or explicit repository requirements still need their applicable checks. This equivalence never proves that separately deployed environments have the same schema, worker or build.
+
+## Scheduled workers
+
+- Inspect the active worker, its target and cadence before introducing a second scheduler. Observe a scheduler-triggered invocation independently of a manual request. Check that the run reached the intended endpoint/process, used the expected authorization and recorded its outcome without exposing secrets.
+- A successful run with zero eligible records establishes scheduler and worker reachability. Verify real processing separately with an authorized representative job and its downstream result. Keep provider and device evidence separate.

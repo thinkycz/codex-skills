@@ -17,3 +17,5 @@ Read only the reference matching the current question; these are not a mandatory
 - [Ui Quality Checklist](implement-ui-quality-checklist.md): for ui quality checklist.
 
 For a game playfield or HUD, read [game interaction acceptance](implement-game-interactions.md).
+
+For a print view produced by the application, read [print layout acceptance](implement-print-layouts.md). Standalone print files use the appropriate document or design workflow.

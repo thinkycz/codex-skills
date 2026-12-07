@@ -8,3 +8,5 @@
 6. Distinguish draft, saved, submitted for review, published and observed customer-visible states. Publish when the current request authorizes going live; otherwise leave the requested draft/submission state. Do not place an order to test a menu.
 
 Report a compact platform/branch/change/price/publication/verification checklist. A missing platform login blocks only that platform; finish unaffected authorized catalogs and state the remaining blocker.
+
+For a topping or other shared modifier, inspect its existing group, price, applicable products and branch before editing. Verify the saved option and price on each merchant platform and open an eligible drink in the customer catalog where available. Record merchant-only evidence if the customer view is unavailable. Use existing variants or modifiers when a matching entry already exists.

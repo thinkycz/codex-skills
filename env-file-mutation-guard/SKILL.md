@@ -1,7 +1,7 @@
 ---
 name: env-file-mutation-guard
 description: Protect .env files and environment templates from unrequested edits; use whenever work could modify, redact, clean, regenerate, or normalize .env* content.
-version: 1.0.1
+version: 1.1.0
 category: safety
 sources:
   - explicit user preference from a production debugging incident
@@ -61,3 +61,5 @@ Reading these files for an in-scope task is allowed. Never echo or reproduce cre
 ## Completion Check
 
 Before finishing any task that touched configuration or credentials, inspect the changed-file list. If an environment file changed without direct authorization, restore only the agent-created environment-file change while preserving user-owned work, then report the correction.
+
+For a requested template update, document variable names with blank or clearly synthetic example values. Keep deployment credentials and dedicated worker secrets in the authorized target configuration. If commit or push is requested, inspect the staged template without exposing values. If an unrelated credential in the same file would be included in the requested change, flag the file and variable and resolve scope before publishing it.

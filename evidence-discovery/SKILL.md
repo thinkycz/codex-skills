@@ -1,7 +1,7 @@
 ---
 name: evidence-discovery
 description: Research bounded questions, compare exact options, discover repository conventions or explain current product capabilities to clients. Separate source facts, runtime observations and inference.
-version: 1.2.0
+version: 1.3.0
 category: orchestration
 sources:
   - Supplied task evidence and applicable project conventions

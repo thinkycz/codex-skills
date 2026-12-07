@@ -1,7 +1,7 @@
 interface:
   display_name: "Ticket Driven Delivery"
   short_description: "Deliver scoped tickets and actionable mobile handoffs"
-  default_prompt: "Use $ticket-driven-delivery to deliver the requested tickets while preserving project tooling, checking relevant gates and preparing an accurate platform-specific handoff."
+  default_prompt: "Use $ticket-driven-delivery to deliver scoped tickets and publish an authorized closeout with commit, deployment evidence and executable remaining checks."
 
 policy:
   allow_implicit_invocation: true

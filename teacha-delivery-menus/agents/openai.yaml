@@ -1,4 +1,4 @@
 interface:
   display_name: "Teacha Delivery Menus"
   short_description: "Maintain delivery menus and approved bundle pricing"
-  default_prompt: "Use $teacha-delivery-menus to complete this requested workflow with current branch context, existing authorization and verified saved outcomes."
+  default_prompt: "Use $teacha-delivery-menus to update the requested branch and platform, verify modifier reachability from a drink, and report merchant and customer evidence."

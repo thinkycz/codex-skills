@@ -1158,6 +1158,106 @@
           ]
         }
       ]
+    },
+    {
+      "name": "recent device, delivery and maintenance workflows",
+      "skills": [
+        {
+          "id": "local-tooling-maintenance",
+          "fixtures": [
+            {
+              "prompt": "Prepare a Mac-to-Mac credential transfer. An encrypted archive opened once in the script that created it, but Finder rejects the same typed password. The old Mac has not been erased. Outline corrective and restore checks without modifying the original.",
+              "expected_owner": "local-tooling-maintenance",
+              "mode": "work"
+            },
+            {
+              "prompt": "After I installed the macOS USB multifunction driver, the queue completed but the sheet came out blank. I also need scanning through Image Capture. Describe how to verify both.",
+              "expected_owner": "local-tooling-maintenance",
+              "mode": "work"
+            }
+          ]
+        },
+        {
+          "id": "legacy-device-recovery",
+          "fixtures": [
+            {
+              "prompt": "The Linux desktop we installed on my older Chromebook boots. Its launcher stops opening and the top bar sometimes becomes transparent. Describe a reversible investigation.",
+              "expected_owner": "legacy-device-recovery",
+              "mode": "linux"
+            }
+          ]
+        },
+        {
+          "id": "verification-before-completion",
+          "fixtures": [
+            {
+              "prompt": "On TEST, a scheduled subscription reconciliation returned 200 with no rows. The mobile store verifier still says credentials are missing. What did we verify, and what remains?",
+              "expected_owner": "verification-before-completion",
+              "mode": "verify"
+            }
+          ]
+        },
+        {
+          "id": "ticket-driven-delivery",
+          "fixtures": [
+            {
+              "prompt": "I deployed this commit to TEST. Post an authorized ticket comment with the change, passing local tests and the mobile steps still pending. You have not checked TEST yourself.",
+              "expected_owner": "ticket-driven-delivery",
+              "mode": "closeout"
+            }
+          ]
+        },
+        {
+          "id": "evidence-discovery",
+          "fixtures": [
+            {
+              "prompt": "Explain how an admin can approve a worker and leave only one public profile photo. The agency portal has Activate and appends photos. Admin can view photos. No edits are requested.",
+              "expected_owner": "evidence-discovery",
+              "mode": "explain"
+            }
+          ]
+        },
+        {
+          "id": "frontend-design",
+          "fixtures": [
+            {
+              "prompt": "Update our web app print layout for three vouchers per A4 page. Older batches can contain any count. The printout must line up with stock at actual size.",
+              "expected_owner": "frontend-design",
+              "mode": "implement"
+            }
+          ]
+        },
+        {
+          "id": "teacha-business-communications",
+          "fixtures": [
+            {
+              "prompt": "Update the supplier reply draft with two visit options and attach three approved photos. Ask the supplier to confirm one slot. Keep it as a draft.",
+              "expected_owner": "teacha-business-communications",
+              "mode": "correspondence"
+            }
+          ]
+        },
+        {
+          "id": "teacha-delivery-menus",
+          "fixtures": [
+            {
+              "prompt": "Add an approved topping to one named branch across Wolt, Bolt Food and Foodora. Only one platform exposes a customer preview for that branch.",
+              "expected_owner": "teacha-delivery-menus",
+              "mode": "work"
+            }
+          ]
+        },
+        {
+          "id": "env-file-mutation-guard",
+          "fixtures": [
+            {
+              "prompt": "Add and push two new variable names in .env.example only. The existing template also contains an unrelated value that looks like a real private key.",
+              "expected_owner": "env-file-mutation-guard",
+              "mode": "work"
+            }
+          ]
+        }
+      ]
     }
   ],
   "schema_version": 2

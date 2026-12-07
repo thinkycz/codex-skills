@@ -1,7 +1,7 @@
 ---
 name: teacha-business-communications
 description: "Draft Teacha partner correspondence or answer Google Maps customer reviews in their original language, preserving approved commercial facts and distinguishing drafts from publication."
-version: 1.0.0
+version: 1.1.0
 category: operations
 sources:
   - Reviewed user-confirmed workflows and source artifacts

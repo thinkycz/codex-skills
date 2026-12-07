@@ -1,4 +1,4 @@
 interface:
   display_name: "Evidence Discovery"
   short_description: "Research exact options and explain product capabilities"
-  default_prompt: "Use $evidence-discovery to research this question or explain current product capabilities with source-backed facts, relevant runtime observations and explicit uncertainty."
+  default_prompt: "Use $evidence-discovery to answer from source and observed behavior, including the actual role, action, product surface and unresolved gaps."

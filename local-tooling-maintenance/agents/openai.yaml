@@ -1,7 +1,7 @@
 interface:
   display_name: "Local Tooling Maintenance"
   short_description: "local tooling maintenance workflows"
-  default_prompt: "Use $local-tooling-maintenance for the requested work within its stated boundary."
+  default_prompt: "Use $local-tooling-maintenance to maintain the requested local tool, driver or migration scope and verify the actual device or restore path."
 
 policy:
   allow_implicit_invocation: true

@@ -1,18 +1,18 @@
 {
-  "reviewed_at": "2026-10-17",
-  "source": "Recent accessible conversation review plus partial Computer History summaries and focused source checks; not a complete account export or model evaluation.",
-  "threads_reviewed": 50,
+  "reviewed_at": "2026-12-07",
+  "window_start": "2026-11-18",
+  "window_end": "2026-12-07",
+  "source": "Targeted review of accessible active and archived Codex and ChatGPT chats. Some chats were sampled by turn and on-screen attachments were unavailable. No Computer History or skill-load telemetry used.",
+  "threads_reviewed": 27,
   "codex_threads": 18,
-  "recent_chatgpt_conversations": 32,
-  "computer_history_window_start": "2026-10-10",
-  "computer_history_window_end": "2026-10-16",
-  "computer_history_coverage": "partial",
+  "recent_chatgpt_conversations": 9,
   "skill_turn_mentions": {},
   "routing_signals": [
-    "Preserve existing package-manager and equivalent-check boundaries.",
-    "Distinguish upgrade migration, email delivery and payment fulfillment evidence.",
-    "Separate roster, inventory review, delivery menus and correspondence ownership.",
-    "Apply latest explicit corrections without making project choices global defaults."
+    "Verify the Mac restore path and physical print or scan separately from tool success.",
+    "Distinguish scheduler health, provider purchase and restore, reported deployment and mobile acceptance.",
+    "Trace admin actions through the right role and interface before presenting instructions.",
+    "Verify voucher print geometry, attachment and draft state, and customer-facing modifiers through the intended surface.",
+    "Keep environment templates and target credentials separate."
   ],
   "previous_reviews": [
     {
@@ -55,6 +55,23 @@
       "recent_chatgpt_conversations": 25,
       "empty_archived_tasks": 1,
       "skill_turn_mentions": {}
+    },
+    {
+      "reviewed_at": "2026-10-17",
+      "source": "Recent accessible conversation review plus partial Computer History summaries and focused source checks; not a complete account export or model evaluation.",
+      "threads_reviewed": 50,
+      "codex_threads": 18,
+      "recent_chatgpt_conversations": 32,
+      "computer_history_window_start": "2026-10-10",
+      "computer_history_window_end": "2026-10-16",
+      "computer_history_coverage": "partial",
+      "skill_turn_mentions": {},
+      "routing_signals": [
+        "Preserve existing package-manager and equivalent-check boundaries.",
+        "Distinguish upgrade migration, email delivery and payment fulfillment evidence.",
+        "Separate roster, inventory review, delivery menus and correspondence ownership.",
+        "Apply latest explicit corrections without making project choices global defaults."
+      ]
     }
   ]
 }

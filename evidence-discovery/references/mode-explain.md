@@ -9,3 +9,5 @@ Use for client meetings, admin walkthroughs and practical instructions about an 
 5. If a spreadsheet or document is requested, use the available artifact workflow and validate its contents and layout. A prose request alone does not require an export or an extra skill chain.
 
 Inspect forms without submitting them. Client explanations do not authorize changing settings, approving records, creating accounts or messaging the client. Preserve uncertainty where current runtime evidence is unavailable.
+
+For a question such as who can activate, approve, publish or replace a record, trace each named action from its actual UI surface to the write path and permission checks. Map distinct effects such as activation, verification, public eligibility, and ordering of visible items independently. If the role's UI lacks the operation, state the available actions and identify the missing capability before outlining a proposed change. Keep API availability separate from admin or mobile support.

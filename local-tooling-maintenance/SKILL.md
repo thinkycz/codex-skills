@@ -1,12 +1,12 @@
 ---
 name: local-tooling-maintenance
-description: Safely change installed developer tools, plugins and layered local configuration within explicit scope.
-version: 1.1.0
+description: Maintain installed tools, plugins, macOS peripheral drivers and local configuration, or prepare a verified Mac migration backup within explicit scope.
+version: 1.2.0
 category: execution
 sources:
   - Supplied task evidence and applicable project conventions
 use_when:
-  - Safely change installed developer tools, plugins and layered local configuration within explicit scope.
+  - The user requests local tooling maintenance, Mac migration preparation, or macOS printer or scanner setup.
 avoid_when:
   - The requested outcome belongs to another owner or exceeds the authorized scope.
 artifacts:
@@ -33,3 +33,7 @@ Read only what the current task needs; supporting references do not mandate extr
 
 - [Inventory And Ownership](references/inventory-and-ownership.md): for inventory and ownership.
 - [Verification](references/verification.md): for verification.
+- [Mac migration](references/mac-migration.md) covers local data and credential transfer, backup gaps and restore checks before erasing the old Mac.
+- [Mac printer and scanner setup](references/mac-print-scan.md) covers third-party drivers, local diagnosis and physical print/scan acceptance.
+
+Use mac-network-storage-recovery when the requested outcome is working Finder access or a network Time Machine destination.

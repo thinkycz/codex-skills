@@ -1,4 +1,4 @@
 interface:
   display_name: "Custom Skill Routing"
   short_description: "Choose precise delivery, research or operations owners"
-  default_prompt: "Use $custom-skill-routing to select the owner and mode for this requested outcome, separating source delivery, verification, client explanations and live operations."
+  default_prompt: "Use $custom-skill-routing to route the requested outcome to its primary owner and bring in only dependencies that the task needs."

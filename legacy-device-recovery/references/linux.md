@@ -7,3 +7,7 @@ The reviewed older Mac's graphics were a blocker for the requested Hyprland-base
 For Chromebooks, check the exact board's firmware support, write protection, storage and ChromeOS restoration requirements. Developer Mode, disk replacement and firmware flashing have different data/recovery consequences. Prepare required backups, firmware copies and recovery media before the authorized destructive step. Do not promise that ChromeOS can be restored merely because a recovery image exists; verify the boot-firmware restoration route too.
 
 Verify boot/network/storage first, then the selected desktop/session, graphics, input and required device behavior. “The installer has internet” does not establish a working installed system. Report untested suspend, Wi-Fi, audio or other requested peripherals as unverified rather than inferring them from successful boot.
+
+## Installed desktop troubleshooting
+
+For a broken launcher, zoom control or panel after a successful install, identify the installed distribution release, compositor and component handling that feature. Check the effective keybinding and whether the component is running, hidden or styled transparently. Use the supported restart for the affected component and release, then retest the original shortcut or display behavior. Diagnose any remaining symptom separately and preserve unrelated user configuration.

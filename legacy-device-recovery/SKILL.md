@@ -1,12 +1,12 @@
 ---
 name: legacy-device-recovery
-description: Recover an older Apple TV or repurpose an older Mac/Chromebook with Linux, using exact hardware and firmware evidence plus a recoverable installation path.
-version: 1.0.1
+description: Recover an older Apple TV, repurpose an older Mac or Chromebook with Linux, or troubleshoot that installed Linux desktop. Check hardware, firmware and recovery options before installation.
+version: 1.1.0
 category: device-support
 sources:
   - Reviewed user-confirmed workflows and current source artifacts
 use_when:
-  - The user requests an Apple TV jailbreak/Kodi recovery or Linux repurposing on an older Mac or Chromebook.
+  - The user requests an Apple TV jailbreak/Kodi recovery or Linux repurposing on an older Mac or Chromebook, or follow-up troubleshooting for that installed Linux desktop.
 avoid_when:
   - The task is Finder/Time Machine storage recovery, electrical rewiring, or only a device-specification lookup.
 artifacts:
